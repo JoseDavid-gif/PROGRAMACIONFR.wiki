@@ -1,4 +1,4 @@
-TRABAJO CONSULTA PROGRAMACION FUNCIONAL Y REACTIVA
+**TRABAJO CONSULTA PROGRAMACION FUNCIONAL Y REACTIVA**
 
 ![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/2a6c497f-1e62-43cd-95df-180d204e5fca)
 
@@ -38,13 +38,14 @@ Caracteristicas de los frameworks reactivos
 
 **6. OPERADORES**
 
-En programación funcional y reactiva, los operadores son funciones especializadas que se utilizan para manipular y transformar datos de manera declarativa. Estos operadores permiten realizar operaciones sobre colecciones de datos de una manera funcional y expresiva. Como por ejemplo Map, Filter, Reduce, FlatMap
+En programación funcional y reactiva, los operadores son funciones especializadas que se utilizan para manipular y transformar datos de manera declarativa. Estos operadores permiten realizar operaciones sobre colecciones de datos de una manera funcional y expresiva. Aplica una función a cada elemento de una colección, generando una nueva colección con los resultados. Es útil para transformar cada elemento de una colección según una regla especificada. Algunos ejemplos de operadores son: Map, Filter, Reduce, FlatMap
 
 
 
 **7. ELABORE UN EJEMPLO **
 
 **BIBLIOGRAFIA:**
+
 -Patrón Observer: ¿en qué consiste este patrón de diseño? (2020, octubre 19). IONOS Digital Guide; IONOS. https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/que-es-el-patron-observer/
 
 -Ortega Mateo, E. (2020, marzo 27). Patrón de comportamiento - Observer. Somos PNT - Desarrollamos Software. https://somospnt.com/blog/155-patron-de-comportamiento-observer
