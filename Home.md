@@ -30,15 +30,5 @@ NOMBRE: Jose David Caraguay Armijos
 
 **BIBLIOGRAFIA:**
 
--Patrón Observer: ¿en qué consiste este patrón de diseño? (2020, octubre 19). IONOS Digital Guide; IONOS. https://www.ionos.es/digitalguide/paginas-web/desarrollo-web/que-es-el-patron-observer/
-
--Ortega Mateo, E. (2020, marzo 27). Patrón de comportamiento - Observer. Somos PNT - Desarrollamos Software. https://somospnt.com/blog/155-patron-de-comportamiento-observer
-
--Martin, M. (2023, junio 22). SolidJS: El Framework reactivo. Adictos al trabajo. https://www.adictosaltrabajo.com/2023/06/22/solidjs/
-
-
-
-
-
 
 
