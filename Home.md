@@ -8,9 +8,6 @@ NOMBRE: Jose David Caraguay Armijos
 
 **3. PATRON OBSERVER**
 
-![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/c591a45e-e12a-4f73-bc86-a2500d6cf6e5)
-
-
 El patrón Observer es un patrón de diseño de software que se utiliza en programación reactiva para establecer una relación de dependencia uno a muchos entre objetos, de modo que cuando un objeto cambia su estado, todos sus dependientes son notificados y actualizados automáticamente. Este patrón es fundamental en la programación reactiva y se utiliza ampliamente en el desarrollo de sistemas que necesitan reaccionar a cambios en tiempo real también se puede decir que es un patrón de diseño en el que hay dos tipos de objetos: observadores y sujetos observables. Un observador es un objeto que observa los cambios de uno o más sujetos; un sujeto es un objeto que mantiene una lista de sus observadores y les notifica automáticamente cuando cambia de estado.
 
 Los componentes del Patrón Observer son los siguientes:
@@ -34,6 +31,8 @@ Los componentes del Patrón Observer son los siguientes:
 
 -Clase concreta que está atenta de los cambios de IObserver, esta clase hereda de IObserver y debe de implementar sus métodos.
 - Almacena una referencia al sujeto si necesita consultar detalles adicionales al recibir una notificación.
+
+![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/c591a45e-e12a-4f73-bc86-a2500d6cf6e5)
 
 
 
