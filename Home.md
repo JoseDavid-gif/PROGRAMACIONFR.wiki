@@ -100,35 +100,35 @@ Un operando puede ser una constante, una variable o el resultado de una función
 
 Los operadores en programación reactiva se pueden clasificar en varias categorías según la funcionalidad que proporcionan estos son algunos ejemplos:
 
-Operadores de Transformación:
+**Operadores de Transformación:**
 
 Cambian los elementos de un flujo. Por ejemplo, el operador map transforma cada elemento de acuerdo con una función proporcionada.
 
-Operadores de Filtrado:
+**Operadores de Filtrado:**
 
 Permiten seleccionar o excluir ciertos elementos del flujo basándose en ciertos criterios. Ejemplos incluyen filter y distinct.
 
-Operadores de Combinación:
+**Operadores de Combinación:**
 
 Combina múltiples flujos en uno solo o realiza operaciones con elementos de flujos diferentes. Ejemplos son merge, zip y concat.
 
-Operadores de Tiempo:
+**Operadores de Tiempo:**
 
 Gestionan eventos en función del tiempo. Por ejemplo, debounce espera un tiempo después de la última emisión antes de permitir que un evento pase.
 
-Operadores de Manejo de Errores:
+**Operadores de Manejo de Errores:**
 
 Proporcionan manejo de errores en los flujos. Ejemplos incluyen catch y retry.
 
-Operadores de Agregación:
+**Operadores de Agregación:**
 
 Realizan operaciones de agregación en los elementos de un flujo. Por ejemplo, reduce combina todos los elementos en uno solo mediante una función acumulativa.
 
-Operadores de Utilidad:
+**Operadores de Utilidad:**
 
 Ofrecen funcionalidades adicionales, como do para realizar acciones secundarias en los elementos del flujo sin afectar el flujo principal.
 
-Operadores de Condiciones:
+**Operadores de Condiciones:**
 
 Permiten realizar operaciones basadas en condiciones. Por ejemplo, takeWhile emite elementos mientras se cumpla una condición dada.
 
