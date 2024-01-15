@@ -1,8 +1,8 @@
 **TRABAJO CONSULTA PROGRAMACION FUNCIONAL Y REACTIVA**
+NOMBRE: Jose David Caraguay Armijos
 
 ![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/2a6c497f-1e62-43cd-95df-180d204e5fca)
 
-NOMBRE: Jose David Caraguay Armijos
 1. MANIFIESTO REACTIVO
 2. REALICE UNA CONSULTA SOBRE LA PROGRAMACION REACTIVA
 
@@ -12,7 +12,7 @@ El patrón Observer es un patrón de diseño de software que se utiliza en progr
 
 Los componentes del Patrón Observer son los siguientes:
 
-**IObservable: **
+**IObservable**
 
 -Interface que deben de implementar todos los objetos que quieren ser observados, en ella se definen los métodos mínimos que se deben implementar. 
 -Mantiene una lista de observadores y proporciona métodos para agregar, eliminar y notificar observadores. 
