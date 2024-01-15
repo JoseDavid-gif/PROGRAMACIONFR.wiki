@@ -65,10 +65,13 @@ Los componentes del Patrón Observer son los siguientes:
 
 **5. FRAMEWORKS REACTIVOS**
 
+![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/4f2f90a5-63bd-462d-877a-5f3a3b4ac1dc)
+
+
 Un framework reactivo en programación reactiva es un conjunto de herramientas y patrones de diseño que facilitan el desarrollo de aplicaciones que responden de manera eficiente a cambios en los datos o eventos. La programación reactiva se centra en la propagación automática de cambios y en la gestión de eventos asíncronos. En el contexto de la programación reactiva, el término "reactivo" se refiere a la capacidad de reaccionar automáticamente a los cambios en los datos, eventos o condiciones del sistema, en lugar de depender de enfoques más tradicionales basados en la programación imperativa.
 En cada framework de programación reactiva se llaman de una forma distinta, pero básicamente son un conjunto de hilos donde se van a ejecutar las operaciones, y unas reglas que optimizan su uso para ser lo más eficientes posibles.
 
-¿Dónde se aplica la Programación Reactiva?
+**¿Dónde se aplica la Programación Reactiva?**
 
 Uno de los aspectos más importantes, es dónde y cómo aplicar la Programación Reactiva en los lenguajes de Java y para quienes utilizan frameworks de Javascript.Para aquellos que utilizan Java, se destaca RxJava. Esta librería y su primera versión 1.x  fue una de las pioneras en el desarrollo reactivo Java y actualmente, se está trabajando en la versión 3. Es importante distinguir que se encuentra integrada en diferentes frameworks como Spring MVC, Spring Cloud o Netflix OSS. 
 Por otro lado, la recomendación para aquellos que utilizan frameworks de Javascript es React + redux-saga: Este es un framework que se considera reactivo y se controla integrando un estado global a la aplicación, para ello, se actualiza constantemente con efectos colaterales.
@@ -76,27 +79,60 @@ Por otro lado, la recomendación para aquellos que utilizan frameworks de Javasc
 Frameworks reactivos más conocidos en diferentes plataformas:
 
 1.ReactiveX (Rx):
+
 •Descripción: ReactiveX es una biblioteca que implementa el patrón Observer y proporciona un conjunto de operadores para manipular flujos de datos asíncronos y eventos. Existen implementaciones de ReactiveX para varios lenguajes, como RxJava (Java), RxJS (JavaScript), RxSwift (Swift), entre otros.
 
 2.Project Reactor:
+
 •Descripción: Project Reactor es un framework reactivo para el desarrollo de aplicaciones en Java. Está basado en el modelo de programación reactiva y proporciona abstracciones como Flux (para flujos de datos con cero o más elementos) y Mono (para flujos de datos con cero o un elemento). Se utiliza comúnmente en combinación con Spring Framework para el desarrollo de aplicaciones empresariales.
 
 3.Akka Streams:
+
 •Descripción: Akka Streams es parte del conjunto de herramientas Akka para el desarrollo de sistemas concurrentes y distribuidos en Scala y Java. Proporciona una API para procesar secuencias de elementos de manera reactiva y eficiente. Akka Streams se integra con el modelo de actores de Akka para manejar la concurrencia y la escalabilidad.
 
 4.Vert.x:
+
 •Descripción: Vert.x es un toolkit para el desarrollo de aplicaciones reactivas y escalables en la Máquina Virtual de Java (JVM). Proporciona una arquitectura basada en eventos y soporta lenguajes como Java, JavaScript, Kotlin y Groovy. Vert.x incluye módulos para manejar HTTP, WebSocket, bases de datos y otros protocolos.
-
-
-
-
-
 
 **6. OPERADORES**
 
+Un operando puede ser una constante, una variable o el resultado de una función. Los operadores son aritméticos, lógicos y relacionales. Al igual que sucede en C, la funcionalidad de un operador puede variar según el tipo de datos de los operandos especificados en la expresión. Estos operadores permiten realizar diversas operaciones en los eventos o datos que fluyen a través de un stream (flujo), y son fundamentales para trabajar de manera eficiente y expresiva en entornos reactivos. 
 
+Los operadores en programación reactiva se pueden clasificar en varias categorías según la funcionalidad que proporcionan estos son algunos ejemplos:
 
+Operadores de Transformación:
 
+Cambian los elementos de un flujo. Por ejemplo, el operador map transforma cada elemento de acuerdo con una función proporcionada.
+
+Operadores de Filtrado:
+
+Permiten seleccionar o excluir ciertos elementos del flujo basándose en ciertos criterios. Ejemplos incluyen filter y distinct.
+
+Operadores de Combinación:
+
+Combina múltiples flujos en uno solo o realiza operaciones con elementos de flujos diferentes. Ejemplos son merge, zip y concat.
+
+Operadores de Tiempo:
+
+Gestionan eventos en función del tiempo. Por ejemplo, debounce espera un tiempo después de la última emisión antes de permitir que un evento pase.
+
+Operadores de Manejo de Errores:
+
+Proporcionan manejo de errores en los flujos. Ejemplos incluyen catch y retry.
+
+Operadores de Agregación:
+
+Realizan operaciones de agregación en los elementos de un flujo. Por ejemplo, reduce combina todos los elementos en uno solo mediante una función acumulativa.
+
+Operadores de Utilidad:
+
+Ofrecen funcionalidades adicionales, como do para realizar acciones secundarias en los elementos del flujo sin afectar el flujo principal.
+
+Operadores de Condiciones:
+
+Permiten realizar operaciones basadas en condiciones. Por ejemplo, takeWhile emite elementos mientras se cumpla una condición dada.
+
+![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/51e13ec4-6d77-494d-87ba-2cf74bee4c64)
 
 **7. ELABORE UN EJEMPLO **
 
@@ -107,6 +143,10 @@ Frameworks reactivos más conocidos en diferentes plataformas:
 -Programación Reactiva: Ventajas y Desventajas. (2022, diciembre 14). Radio Michi. https://radiomichi.com/programacion-reactiva-ventajas-y-desventa/
 
 -Doonamis. (2020, diciembre 11). La programación reactiva: características y aplicación. Doonamis. https://www.doonamis.com/que-es-la-programacion-reactiva/
+
+-Rubio, E. (2017, noviembre 14). Programación Reactiva, uso de la librería RxJs. Adictos al trabajo. https://www.adictosaltrabajo.com/2017/11/14/programacion-reactiva-uso-de-la-libreria-rxjs/
+
+
 
 
 
