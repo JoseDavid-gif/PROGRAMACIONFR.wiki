@@ -4,7 +4,21 @@ NOMBRE: Jose David Caraguay Armijos
 
 ![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/2a6c497f-1e62-43cd-95df-180d204e5fca)
 
-1. MANIFIESTO REACTIVO
+**1. MANIFIESTO REACTIVO**
+
+Los sistemas construidos como Sistemas Reactivos son más flexibles, con bajo acoplamiento y [escalables]. Esto hace que sean más fáciles de desarrollar y abiertos al cambio. Son significativamente más tolerantes a [fallos](https://www.reactivemanifesto.org/glossary#Failure) y cuando fallan responden con elegancia y no con un desastre. Los Sistemas Reactivos son altamente responsivos, dando a los [usuarios](https://www.reactivemanifesto.org/glossary#User) un feedback efectivo e interactivo.
+
+Los Sistemas Reactivos son:
+
+-Responsivos: El [sistema](https://www.reactivemanifesto.org/glossary#System) responde a tiempo en la medida de lo posible. La responsividad es la piedra angular de la usabilidad y la utilidad, pero más que esto, responsividad significa que los problemas pueden ser detectados rápidamente y tratados efectivamente
+
+-Resilientes: La resiliencia es alcanzada con [replicación](https://www.reactivemanifesto.org/glossary#Replication), contención, [aislamiento](https://www.reactivemanifesto.org/glossary#Isolation) y [delegación](https://www.reactivemanifesto.org/glossary#Delegation). Los fallos son manejados dentro de cada [componente](https://www.reactivemanifesto.org/glossary#Component), aislando cada componente de los demás, y asegurando así que cualquier parte del sistema pueda fallar y recuperarse sin comprometer el sistema como un todo.
+
+-Elásticos: Los Sistemas Reactivos pueden reaccionar a cambios en la frecuencia de peticiones incrementando o reduciendo los [recursos](https://www.reactivemanifesto.org/glossary#Resource) asignados para servir dichas peticiones.
+
+-Orientados a Mensajes: Los Sistemas Reactivos confían en el [intercambio de mensajes](https://www.reactivemanifesto.org/glossary#Message-Driven) [asíncrono](https://www.reactivemanifesto.org/glossary#Asynchronous) para establecer fronteras entre componentes, lo que asegura bajo acoplamiento, aislamiento y [transparencia de ubicación](https://www.reactivemanifesto.org/glossary#Location-Transparency).
+
+
 2. REALICE UNA CONSULTA SOBRE LA PROGRAMACION REACTIVA
 
 **3. PATRON OBSERVER**
@@ -137,6 +151,8 @@ Permiten realizar operaciones basadas en condiciones. Por ejemplo, takeWhile emi
 **7. ELABORE UN EJEMPLO **
 
 **BIBLIOGRAFIA:**
+
+-El Manifiesto de Sistemas Reactivos. (s/f). Reactivemanifesto.org. Recuperado el 15 de enero de 2024, de https://www.reactivemanifesto.org/es
 
 -Goette, E. (s/f). Emanuel Goette, alias Crespo. Blogspot.com. Recuperado el 15 de enero de 2024, de https://emanuelpeg.blogspot.com/2021/09/el-patron-observador-en-la-programacion.html
 
