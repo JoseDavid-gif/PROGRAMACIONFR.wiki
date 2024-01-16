@@ -6,20 +6,72 @@ NOMBRE: Jose David Caraguay Armijos
 
 **1. MANIFIESTO REACTIVO**
 
-Los sistemas construidos como Sistemas Reactivos son más flexibles, con bajo acoplamiento y [escalables]. Esto hace que sean más fáciles de desarrollar y abiertos al cambio. Son significativamente más tolerantes a [fallos](https://www.reactivemanifesto.org/glossary#Failure) y cuando fallan responden con elegancia y no con un desastre. Los Sistemas Reactivos son altamente responsivos, dando a los [usuarios](https://www.reactivemanifesto.org/glossary#User) un feedback efectivo e interactivo.
-
+Los sistemas construidos como Sistemas Reactivos son más flexibles, con bajo acoplamiento y escalables. Esto hace que sean más fáciles de desarrollar y abiertos al cambio. Son significativamente más tolerantes a fallos y cuando fallan responden con elegancia y no con un desastre. Los Sistemas Reactivos son altamente responsivos, dando a los usuarios un feedback efectivo e interactivo.
 Los Sistemas Reactivos son:
 
--Responsivos: El [sistema](https://www.reactivemanifesto.org/glossary#System) responde a tiempo en la medida de lo posible. La responsividad es la piedra angular de la usabilidad y la utilidad, pero más que esto, responsividad significa que los problemas pueden ser detectados rápidamente y tratados efectivamente
+-Responsivos: El sistema responde a tiempo en la medida de lo posible. La responsividad es la piedra angular de la usabilidad y la utilidad, pero más que esto, responsividad significa que los problemas pueden ser detectados rápidamente y tratados efectivamente
 
--Resilientes: La resiliencia es alcanzada con [replicación](https://www.reactivemanifesto.org/glossary#Replication), contención, [aislamiento](https://www.reactivemanifesto.org/glossary#Isolation) y [delegación](https://www.reactivemanifesto.org/glossary#Delegation). Los fallos son manejados dentro de cada [componente](https://www.reactivemanifesto.org/glossary#Component), aislando cada componente de los demás, y asegurando así que cualquier parte del sistema pueda fallar y recuperarse sin comprometer el sistema como un todo.
+-Resilientes: La resiliencia es alcanzada con replicación, contención, aislamiento y delegacion. Los fallos son manejados dentro de cada componente, aislando cada componente de los demás, y asegurando así que cualquier parte del sistema pueda fallar y recuperarse sin comprometer el sistema como un todo.
 
--Elásticos: Los Sistemas Reactivos pueden reaccionar a cambios en la frecuencia de peticiones incrementando o reduciendo los [recursos](https://www.reactivemanifesto.org/glossary#Resource) asignados para servir dichas peticiones.
+-Elásticos: Los Sistemas Reactivos pueden reaccionar a cambios en la frecuencia de peticiones incrementando o reduciendo los recursos asignados para servir dichas peticiones.
 
--Orientados a Mensajes: Los Sistemas Reactivos confían en el [intercambio de mensajes](https://www.reactivemanifesto.org/glossary#Message-Driven) [asíncrono](https://www.reactivemanifesto.org/glossary#Asynchronous) para establecer fronteras entre componentes, lo que asegura bajo acoplamiento, aislamiento y [transparencia de ubicación](https://www.reactivemanifesto.org/glossary#Location-Transparency).
+-Orientados a Mensajes: Los Sistemas Reactivos confían en el intercambio de mensajes asíncrono para establecer fronteras entre componentes, lo que asegura bajo acoplamiento, aislamiento y transparencia de ubicación.
 
+Manifiesto Reactivo:
+
+1. Responsive (Responsivo):
+
+El sistema debe responder de manera rápida a los cambios y a las interacciones del usuario.
+
+2. Resilient (Resiliente):
+
+El sistema debe ser capaz de manejar errores y fallos de manera adecuada, proporcionando una experiencia de usuario sin interrupciones.
+
+3. Elastic (Elástico):
+
+El sistema debe ser escalable y capaz de adaptarse a diferentes cargas de trabajo, permitiendo un uso eficiente de los recursos.
+
+4. Message-Driven (Basado en Mensajes):
+
+Las comunicaciones entre componentes del sistema deben basarse en mensajes, lo que favorece la independencia y la capacidad de reacción a cambios.
+
+![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/f4f9fdf3-d9f2-4533-b78f-12737326c212)
 
 2. REALICE UNA CONSULTA SOBRE LA PROGRAMACION REACTIVA
+
+Decimos que algo es reactivo cuando reacciona, un ejemplo de esto son las celdas de excel que se calculan en base a otras, notas cómo cuando actualizamos el dato de una celda, el de la otra se actualiza automáticamente, luego por supuesto de ejecutar las operaciones deseadas, ese es el concepto abstracto de programación reactiva.
+La programación reactiva, es un paradigma de programación, tal como lo son la programación orientada a objetos o la programación funcional. En el centro de este paradigma están los datos y la ejecución asíncrona de las operaciones que realiza nuestro programa.
+
+La ejecución asíncrona de instrucciones trae incontables beneficios, mejoras a la experiencia de usuario, al rendimiento de tu código, etc. Sin embargo, es más complicada de razonar y puede presentar desafíos como el compartir información entre dos operaciones que se ejecutan en distintos puntos del tiempo. Uno puede pensar en la ejecución de un programa, como una línea del tiempo, como una flecha que va del inicio del programa, hasta el final. Durante este proceso, algunas operaciones se ejecutan en un orden previamente definido, primero a, luego b y luego c, a esto se le conoce como programación síncrona. Por otro lado, existen algunas operaciones que se ejecutan y sólo traen información al flujo, aunque no se sabe cuándo, a estos procesos los llamamos asíncronos.
+
+Aquí hay algunos conceptos clave asociados con la programación reactiva:
+
+Eventos y Flujos de Datos:
+
+En la programación reactiva, el flujo de datos y los eventos son fundamentales. Los eventos pueden ser cualquier cosa, desde clics del usuario hasta cambios en datos. Estos eventos se consideran como flujos de datos que pueden propagarse a través de la aplicación.
+Asincronía:
+
+La asincronía es esencial en la programación reactiva. Las operaciones no bloqueantes permiten que la aplicación continúe ejecutándose sin esperar a que se completen ciertas tareas. Esto es crucial para mantener la capacidad de respuesta de la aplicación, especialmente en entornos de interfaz de usuario.
+
+Observables:
+
+Un concepto central en la programación reactiva es el uso de observables. Un observable es una secuencia de eventos o valores que se pueden observar. Los observadores suscriben a estos observables para recibir notificaciones cuando ocurren eventos.
+
+Reactive Extensions (Rx):
+
+Reactive Extensions (Rx) es una biblioteca que implementa el patrón observador y facilita la programación reactiva en varios lenguajes de programación. Rx proporciona operadores que permiten manipular y combinar flujos de datos de manera declarativa.
+
+Backpressure:
+
+La programación reactiva también aborda el problema de la sobrecarga de datos mediante técnicas como el "backpressure". Cuando la cantidad de eventos es demasiado alta para que el consumidor los maneje, se puede aplicar retroalimentación de presión para gestionar y controlar el flujo de datos.
+
+Frameworks y Bibliotecas:
+
+Existen numerosos frameworks y bibliotecas que facilitan la implementación de la programación reactiva. Algunos ejemplos incluyen RxJava, RxJS, Reactor, y Akka.
+
+Responsividad, Resiliencia y Elasticidad:
+
+Estos son principios clave en la programación reactiva. Un sistema reactivo debe ser capaz de responder de manera rápida a los eventos, ser resistente a los errores y escalable para manejar diferentes cargas de trabajo.
 
 **3. PATRON OBSERVER**
 
