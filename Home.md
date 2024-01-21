@@ -206,6 +206,10 @@ Permiten realizar operaciones basadas en condiciones. Por ejemplo, takeWhile emi
 
 ![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/134914ef-3231-4190-a695-6713d202f94e)
 
+Resultado:
+
+![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/61611541-a59d-4fa7-b0d6-3ef0ba3076c3)
+
 
 **BIBLIOGRAFIA:**
 
