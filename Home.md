@@ -202,6 +202,11 @@ Permiten realizar operaciones basadas en condiciones. Por ejemplo, takeWhile emi
 
 **7. ELABORE UN EJEMPLO **
 
+![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/eb722c6b-d88d-4a9c-b192-2c325e464989)
+
+![image](https://github.com/JoseDavid-gif/PROGRAMACIONFR/assets/116086797/134914ef-3231-4190-a695-6713d202f94e)
+
+
 **BIBLIOGRAFIA:**
 
 -El Manifiesto de Sistemas Reactivos. (s/f). Reactivemanifesto.org. Recuperado el 15 de enero de 2024, de https://www.reactivemanifesto.org/es
